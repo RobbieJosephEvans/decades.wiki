@@ -2,8 +2,12 @@ On this page, I will be documenting all my progress throughout the course of the
 
 Whether it be a simple error fix or new page commit, come here to see what I'm doing, every step of the way.
 
+## Log
 
+#### April 23rd - Class#1:
 
-April ____ (last class):
-organization of folders
-...
+##### -organization of folders
+##### -push initial prototype to GitHub
+##### -Finish full-functioning "invite-a-friend" button
+
+###### ...
