@@ -4,10 +4,13 @@ Whether it be a simple error fix or new page commit, come here to see what I'm d
 
 ## Log
 
-#### April 23rd - Class#1:
+#### April 27th - Class #1:
 
 ##### -organization of folders
 ##### -push initial prototype to GitHub
 ##### -Finish full-functioning "invite-a-friend" button
+
+#### April 23rd - Class #1:
+
 
 ###### ...
