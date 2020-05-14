@@ -10,8 +10,12 @@
 
 ## #2:
 
-### As you can see in the image below, a problem was created when I transported the background onto my website: my website had very poor contrast.
+#### As you can see in the image below, a problem was created when I transported the background onto my website: my website had very poor contrast.
 ![contrastImage](decadesBackgroundImage.png)
-### I added a background-clip around the text to address this problem. Here's a snip bit of my code, and how it turned out.
+#### I added a background-clip around the text to address this problem. Here's a snip bit of my code, and how it turned out.
 ![error](decadesBackgroundImageAfter.png)
 ![backgroundClipCode.png](backgroundClipCode.png)
+
+## #3:
+#### I added several animations on my landing page. Take a look at them:
+[insert link here](google.com)
