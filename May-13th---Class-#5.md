@@ -14,6 +14,7 @@
 ![contrastImage](https://github.com/RobbieJosephEvans/decades/blob/master/decadesBackgroundExample.png)
 #### I added a background-clip around the text to address this problem. Here's a snip bit of my code, and how it turned out.
 ![error](https://github.com/RobbieJosephEvans/decades/blob/master/decadesBackgroundExampleAfter.png)
+### Code:
 ![backgroundClipCode.png](https://github.com/RobbieJosephEvans/decades/blob/master/backgroundClipCode.png)
 
 ## #3:
