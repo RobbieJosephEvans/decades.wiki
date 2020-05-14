@@ -1,8 +1,8 @@
-### After a long weekend of finishing a history essay, chemistry lab, and club summit, it was nice to get a good session of coding and website-updating today.
+##### After a long weekend of finishing a history essay, chemistry lab, and club summit, it was nice to get a good session of coding and website-updating today.
 
-### For every afternoon this week, I've allocated one page (landing, main, game). Today, the task was to perfect my landing.html.
+##### For every afternoon this week, I've allocated one page (landing, main, game). Today, the task was to perfect my landing.html.
 
-### To do so, I focussed heavily on front-end development: animations, backgrounds, and style. To summarize, here's what I did:
+##### To do so, I focussed heavily on front-end development: animations, backgrounds, and style. To summarize, here's what I did:
 
 ## #1:
 ### Added a cool and 1900s-related background image. Here's the one I selected
