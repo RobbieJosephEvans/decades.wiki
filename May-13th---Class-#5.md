@@ -5,7 +5,7 @@
 ##### To do so, I focussed heavily on front-end development: animations, backgrounds, and style. To summarize, here's what I did:
 
 ## #1:
-### Added a cool and 1900s-related background image. Here's the one I selected
+#### Added a cool and 1900s-related background image. Here's the one I selected
 ![imageURL](https://1tq45j21k9qr27g1703pgsja-wpengine.netdna-ssl.com/wp-content/uploads/2017/08/1960s-1280x640.jpg)
 
 ## #2:
