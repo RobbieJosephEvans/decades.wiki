@@ -1,4 +1,4 @@
-April 23rd - Class #3
+April 23rd - Class #2
 #### These few days were busy, perhaps the busiest of my online learning so far, but I still managed to make some progress.
 #### -renamed files for optimization and efficiency:
 #### In reading [this publication from Princeton University](https://libguides.princeton.edu/c.php?g=102546&p=930626), I learned that it's important to execute proper naming of files from the beginning. Moreover, it's best if one can set proper naming conventions that remain consistent across all files. This way you don't fun into larger problems later on, when you have various pages linked to each other. If that becomes the case, it is more challenging to update all of the hyperlink codes.
